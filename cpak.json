@@ -4,7 +4,7 @@
   "name": "Vesktop",
   "description": "Desktop Discord client with Vencord support.",
   "version": "1.6.7",
-  "image": "ghcr.io/containerpak/vesktop@sha256:aaa1d3e9067e92059faa77386d42981daca85f679aea4d494e290ee35b1f2792",
+  "image": "ghcr.io/containerpak/vesktop@sha256:f21697305dfbdf2c6b641c0f90b19cd8b964d96215206c9975569abffae2d20b",
   "binaries": [
     "/usr/bin/vesktop"
   ],
